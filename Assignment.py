@@ -83,30 +83,30 @@ rqr3qrqrr 3rqrq
 #--------------------------------------------------------------------------------------------#
 #DEF for calculate dmg function part
 #Crit attack doesnt calculate any buff and debuff, it will only calculate base dmg * atk_random * 1.5 
-def crit_chance_calculate_state_check():
-    crit_chance = random.randint(1, 100)
-    if crit_chance <= crit_chance_change:
-        crit_state = True 
-    else:
-        crit_state = False
-    return crit_state
+    def crit_chance_calculate_state_check():
+        crit_chance = random.randint(1, 100)
+        if crit_chance <= player_crit_chance:
+            crit_state = True 
+        else:
+            crit_state = False
+        return crit_state
 
-def atack_random_rate():
-    atk_random = random.uniform(0.7, 1.25)
-    return atk_random
+    def atack_random_rate():
+        atk_random = random.uniform(0.7, 1.25)
+        return atk_random
 
-def calculate_atk_DMG(player_base_ATk, atk_random, crit_state, buff1, buff2):
-    if crit_state == True:
-        atk_DMG = player_base_ATk * atk_random * 1.5
-    else:
-        atk_DMG = player_base_ATk * atk_random * buff1 * buff2
-    return atk_DMG
+    def calculate_atk_DMG(player_base_ATk, atk_random, crit_state, buff1, buff2):
+        if crit_state == True:
+            atk_DMG = player_base_ATk * atk_random * 1.5
+        else:
+            atk_DMG = player_base_ATk * atk_random * buff1 * buff2
+        return atk_DMG
 
-def run_calculate_dmg():
-    crit_chance_calculate_state_check()
-    atack_random_rate()
-    calculate_atk_DMG(player_base_ATK, atk_random, crit_state, buff1, buff2)
-    return atk_DMG
+    def run_calculate_dmg():
+        crit_chance_calculate_state_check()
+        atack_random_rate()
+        calculate_atk_DMG(player_base_ATK, atk_random, crit_state, buff1, buff2)
+        return atk_DMG
 
 #--------------------------------------------------------------------------------------------#
 #DEF for calculate player stats function part
@@ -117,6 +117,7 @@ player_HP = 100
 player_base_ATK = 20
 player_base_DEF = 10
 player_base_SPD = 15
+player_crit_chance = 20
 #--------------------------------------------------------------------------------------------#
 #Intro part 
 breaking_line()
