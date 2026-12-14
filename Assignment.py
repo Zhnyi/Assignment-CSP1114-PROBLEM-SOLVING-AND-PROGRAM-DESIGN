@@ -49,7 +49,7 @@ def draw_goblin():
 
     print(d_goblin)
 
-draw_goblin()
+#draw_goblin()
 
 #--------------------------------------------------------------------------------------------#
 #testing text-based drawing part will be deleted soon
@@ -115,7 +115,7 @@ def crit_chance_calculate_state_check():
         return crit_state
 
 def atack_random_rate():
-        atk_random = random.uniform(0.7, 1.25)
+        atk_random = random.uniform(0.7, 1.1)
         return atk_random
 
 def calculate_atk_DMG(player_base_ATk, atk_random, crit_state, buff1, buff2):
