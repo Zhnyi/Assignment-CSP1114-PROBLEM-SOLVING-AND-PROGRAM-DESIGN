@@ -1,31 +1,69 @@
 #DEF part for groupmembers
 def breaking_line():
-    print("*" * 80)
+    print("*" * 100)
 
 def group_members(no,id,name, contributions):
     print(f" MEMBER_{no}_ID: {id}, MEMBER_{no}_NAME: {name}")
     print(f" MEMBER_{no}_{contributions}")
 
-#DEF part for functons
+
+#--------------------------------------------------------------------------------------------#
+
+#DEF part for text-based drawing 
 def draw_goblin():
-    print("        /\\_/\\\\")
-    print("       /     \\")
-    print("   ___/  * *  \\___")
-    print("  /   |   -   |   \\")
-    print(" /    |  ___  |    \\")
-    print("|     | /   \\ |     |")
-    print("|     | \\___/ |     |")
-    print(" \\    |_______|    /")
-    print("  \\   /|     |\\   /")
-    print("   \\_/ |     | \\_/")
-    print("      /|     |\\")
-    print("     /_|_____|_\\")
-    print("       /     \\")
-# This just testing text-based drawing goblin 
+    print("                 /\\")
+    print("          ______/  \\______")
+    print("       __/   /        \\   \\__")
+    print("      /  \\__/          \\__/  \\")
+    print("     /      \\  *    *  /      \\")
+    print("    /        \\   ---  /        \\")
+    print("   |          \\  ___ /          |")
+    print("   |           \\/   \\/           |")
+    print("    \\          / --- \\          /")
+    print("     \\        /\\_____/\\        /")
+    print("      \\______/ /     \\ \\______/")
+    print("        /    /|_______|\\    \\")
+    print("       /____/  \\_____/  \\____\\")
+    print("          /    /     \\    \\")
+    print("         /____/       \\____\\")
+    print("       _/    \\_       _/    \\_")
+    print("      /_______\\     /_______\\")
+
+#testing text-based drawing part will be deleted soon
+def testing1():
+    test1 = r""" 
+rer e
+rqr3qrqrr 3rqrq
+           423r 4q3
+        32qe
+    """
+    print(test1)
+
+def testing2():
+    test2 = r""" 
+rer e
+rqr3qrqrr 3rqrq
+           423r 4q3
+        32qe
+    """
+    print(test2)
+
+def testing3():
+    test3 = r""" 
+rer e
+rqr3qrqrr 3rqrq
+           423r 4q3
+        32qe
+    """
+    print(test3)
+
+
+#--------------------------------------------------------------------------------------------#
+#DEF for function part
 
 
 
-
+#--------------------------------------------------------------------------------------------#
 #Intro part 
 breaking_line()
 print(" Course: CSP1114 PROBLEM SOLVING AND PROGRAM DESIGN ")
