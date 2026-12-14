@@ -95,17 +95,17 @@ def atack_random_rate():
     atk_random = random.uniform(0.7, 1.25)
     return atk_random
 
-def calculate_atk_DMG(base_dmg, atk_random, crit_state, buff1, buff2):
+def calculate_atk_DMG(player_base_ATk, atk_random, crit_state, buff1, buff2):
     if crit_state == True:
-        atk_DMG = base_dmg * atk_random * 1.5
+        atk_DMG = player_base_ATk * atk_random * 1.5
     else:
-        atk_DMG = base_dmg * atk_random * buff1 * buff2
+        atk_DMG = player_base_ATk * atk_random * buff1 * buff2
     return atk_DMG
 
 def run_calculate_dmg():
     crit_chance_calculate_state_check()
     atack_random_rate()
-    calculate_atk_DMG(base_dmg, atk_random, crit_state, buff1, buff2)
+    calculate_atk_DMG(player_base_ATK, atk_random, crit_state, buff1, buff2)
     return atk_DMG
 
 #--------------------------------------------------------------------------------------------#
@@ -113,7 +113,10 @@ def run_calculate_dmg():
 
 #--------------------------------------------------------------------------------------------#
 #Part for player stats 
-player_HP
+player_HP = 100
+player_base_ATK = 20
+player_base_DEF = 10
+player_base_SPD = 15
 #--------------------------------------------------------------------------------------------#
 #Intro part 
 breaking_line()
@@ -123,7 +126,7 @@ print(" Trimester: 2630 ")
 print(" Group Number (from eBwise): 9")
 breaking_line()
 
-group_members("1", "262FC2622Y", "Chow Zhen Yi", "Coding Part")
+group_members("1", "262FC2622Y", "Chow Zhen Yi", "Damage Calculation and Stats Part")
 
 breaking_line()
 
