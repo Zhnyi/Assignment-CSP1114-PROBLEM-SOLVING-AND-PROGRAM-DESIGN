@@ -83,7 +83,7 @@ rqr3qrqrr 3rqrq
 #--------------------------------------------------------------------------------------------#
 #DEF for calculate dmg function part
 #Crit attack doesnt calculate any buff and debuff, it will only calculate base dmg * atk_random * 1.5 
-    def crit_chance_calculate_state_check():
+def crit_chance_calculate_state_check():
         crit_chance = random.randint(1, 100)
         if crit_chance <= player_crit_chance:
             crit_state = True 
@@ -91,23 +91,25 @@ rqr3qrqrr 3rqrq
             crit_state = False
         return crit_state
 
-    def atack_random_rate():
+def atack_random_rate():
         atk_random = random.uniform(0.7, 1.25)
         return atk_random
 
-    def calculate_atk_DMG(player_base_ATk, atk_random, crit_state, buff1, buff2):
+def calculate_atk_DMG(player_base_ATk, atk_random, crit_state, buff1, buff2):
         if crit_state == True:
             atk_DMG = player_base_ATk * atk_random * 1.5
         else:
             atk_DMG = player_base_ATk * atk_random * buff1 * buff2
         return atk_DMG
 
-    def run_calculate_dmg():
-        crit_chance_calculate_state_check()
-        atack_random_rate()
-        calculate_atk_DMG(player_base_ATK, atk_random, crit_state, buff1, buff2)
+def run_calculate_dmg():
+        global crit_state, atk_random, atk_DMG
+        crit_state = crit_chance_calculate_state_check()
+        atk_random = atack_random_rate()
+        atk_DMG = calculate_atk_DMG(player_base_ATK, atk_random, crit_state, buff1, buff2)
         return atk_DMG
-
+    
+run_calculate_dmg()
 #--------------------------------------------------------------------------------------------#
 #DEF for calculate player stats function part
 
@@ -118,6 +120,10 @@ player_base_ATK = 20
 player_base_DEF = 10
 player_base_SPD = 15
 player_crit_chance = 20
+buff1 = 1
+buff2 = 1
+crit_state = False
+atk_random = None
 #--------------------------------------------------------------------------------------------#
 #Intro part 
 breaking_line()
