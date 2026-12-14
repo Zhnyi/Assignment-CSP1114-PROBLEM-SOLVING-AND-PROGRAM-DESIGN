@@ -14,7 +14,7 @@ player_HP = 100
 player_base_ATK = 20
 player_base_DEF = 10
 player_base_SPD = 15
-player_crit_chance = 0
+player_crit_chance = 20
 buff1 = 1
 buff2 = 1
 crit_state = False
@@ -119,8 +119,12 @@ def run_calculate_dmg():
         atk_random = atack_random_rate()
         atk_DMG = calculate_atk_DMG(player_base_ATK, atk_random, crit_state, buff1, buff2)
         return atk_DMG
-    
 run_calculate_dmg()
+
+#for testing purpose
+for i in range(10):
+    run_calculate_dmg()
+    print(f"Crit State: {crit_state}, Atk Random: {atk_random:.2f}, Atk DMG: {atk_DMG:.2f}")
 #--------------------------------------------------------------------------------------------#
 #DEF for calculate player stats function part
 
