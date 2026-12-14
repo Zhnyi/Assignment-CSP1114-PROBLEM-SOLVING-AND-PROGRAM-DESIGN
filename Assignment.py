@@ -7,7 +7,18 @@ def breaking_line():
 def group_members(no,id,name, contributions):
     print(f" MEMBER_{no}_ID: {id}, MEMBER_{no}_NAME: {name}")
     print(f" MEMBER_{no}_{contributions}")
-
+    
+#--------------------------------------------------------------------------------------------#
+#Part for player stats 
+player_HP = 100
+player_base_ATK = 20
+player_base_DEF = 10
+player_base_SPD = 15
+player_crit_chance = 20
+buff1 = 1
+buff2 = 1
+crit_state = False
+atk_random = None
 
 #--------------------------------------------------------------------------------------------#
 
@@ -113,17 +124,6 @@ run_calculate_dmg()
 #--------------------------------------------------------------------------------------------#
 #DEF for calculate player stats function part
 
-#--------------------------------------------------------------------------------------------#
-#Part for player stats 
-player_HP = 100
-player_base_ATK = 20
-player_base_DEF = 10
-player_base_SPD = 15
-player_crit_chance = 20
-buff1 = 1
-buff2 = 1
-crit_state = False
-atk_random = None
 #--------------------------------------------------------------------------------------------#
 #Intro part 
 breaking_line()
