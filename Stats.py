@@ -16,10 +16,11 @@ player_base_ATK = 20
 player_base_DEF = 15
 player_base_SPD = 15
 player_crit_chance = 5
-player_buff1 = 1.4
-player_buff2 = 1.2
+player_buff1 = 1.0
+player_buff2 = 1.0
 player_crit_state = False
 player_atk_random = None
+player_gold = 50
 
 #--------------------------------------------------------------------------------------------#
 #Part for enemy stats
@@ -92,14 +93,14 @@ def crit_chance_calculate_state_check():
         return crit_state
 
 def atack_random_rate():
-        atk_random = random.uniform(0.7, 1.1)
+        atk_random = random.uniform(0.8, 1.1)
         return atk_random
 
-def calculate_atk_DMG(player_base_ATk, atk_random, crit_state, buff1, buff2):
+def calculate_atk_DMG(player_base_ATK, atk_random, crit_state, buff1, buff2):
         if crit_state == True:
-            atk_DMG = player_base_ATk * atk_random * 1.7
+            atk_DMG = player_base_ATK * atk_random * 1.5
         else:
-            atk_DMG = player_base_ATk * atk_random * buff1 * buff2
+            atk_DMG = player_base_ATK * atk_random * buff1 * buff2
         return atk_DMG
 
 def run_calculate_dmg():
@@ -109,7 +110,6 @@ def run_calculate_dmg():
         atk_DMG = calculate_atk_DMG(player_base_ATK, atk_random, crit_state, player_buff1, player_buff2)
         return atk_DMG
 
-run_calculate_dmg() 
 
 #for testing purpose
 for i in range(30):

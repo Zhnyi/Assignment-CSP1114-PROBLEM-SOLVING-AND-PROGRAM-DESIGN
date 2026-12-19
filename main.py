@@ -5,7 +5,6 @@
 # ==========================================
 
 from character import create_character, display_status
-
 import json
 import re
 from pathlib import Path

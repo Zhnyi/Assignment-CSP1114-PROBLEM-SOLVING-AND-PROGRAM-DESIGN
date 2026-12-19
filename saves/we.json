@@ -1,0 +1,18 @@
+{
+  "name": "we",
+  "class": "Warrior",
+  "hp": 120,
+  "max_hp": 120,
+  "attack": 20,
+  "defense": 15,
+  "level": 1,
+  "exp": 0,
+  "gold": 50,
+  "inventory": [
+    "Health Potion"
+  ],
+  "weapon": "Basic Weapon",
+  "armor": "Basic Armor",
+  "location": "Village",
+  "quests": {}
+}
